@@ -1,1 +1,2 @@
 ﻿Log 1: Initialized Local project workspace.
+log 2: Added feature scaling step before training.
