@@ -1,3 +1,2 @@
-﻿run_id, author, accuracy
-R01, StudentA, 0.83
-R02,StudentsA,0.87
+﻿run_id,author,accuracy
+R01,Student,0.83
